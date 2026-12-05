@@ -1,5 +1,4 @@
 # FinSight-Power-BI
-This Data Analysis project aims to generate insight into the profit and loss performance of a company over 2024 and 2025. By analysing revenue, costs and margins in Power BI, we seek to find where the money went and tell a compelling story with the data.
 
 # FinSight Class Documentation
 
@@ -26,9 +25,9 @@ The data is 4,500 financial transactions from January 2024 to December 2025, in 
 2. **Dashboard:** profit cards, growth cards, revenue trends and the expense breakdown
 3. **Summary:** the profit bridge, growth chart and written findings
 
-![P&L page](screenshots/01-pnl.png)
-![Dashboard page](screenshots/02-dashboard.png)
-![Summary page](screenshots/03-summary.png)
+![P&L page](01-pnl.png.png)
+![Dashboard page](02-dashboard.png.png)
+![Summary page](03-summary.png.png)
 
 ### Key Findings
 
@@ -52,11 +51,6 @@ The data is 4,500 financial transactions from January 2024 to December 2025, in 
 2. Control logistics and import costs: consolidate shipments and renegotiate rates.
 3. Set branch cost targets, review them monthly, and require a department on every transaction.
 
-### Files
-
-- `FinSight_Report.pbix`: the Power BI report (open it in Power BI Desktop)
-- `FinSight_Report.pdf`: the report as a PDF
-- `screenshots`: images of the three pages
 
 ### Team
 CAPSTONE PROJECT (Group 161)
