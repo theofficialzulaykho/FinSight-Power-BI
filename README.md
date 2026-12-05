@@ -25,9 +25,9 @@ The data is 4,500 financial transactions from January 2024 to December 2025, in 
 2. **Dashboard:** profit cards, growth cards, revenue trends and the expense breakdown
 3. **Summary:** the profit bridge, growth chart and written findings
 
-![P&L page](01-pnl.png.png)
-![Dashboard page](02-dashboard.png.png)
-![Summary page](03-summary.png.png)
+![P&L page](01-pnl.png)
+![Dashboard page](02-dashboard.png)
+![Summary page](03-summary.png)
 
 ### Key Findings
 
